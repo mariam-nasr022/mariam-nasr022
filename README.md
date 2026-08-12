@@ -2,16 +2,16 @@
 
 🎓 Computer & Information Science Student at Mansoura University
 
-💻 Interested in Software Development, Linux, System Administration, and DevOps
+💻 Linux & System Administration | Bash Scripting | Git & GitHub | DevOps
 
- Currently building my skills in Linux, Bash Scripting, Git & GitHub
+Currently building my skills in Linux, Bash Scripting, Git & GitHub.
 
 ---
 
 ## 🛠️ Technologies & Tools
 
 **Programming Languages**
-C++ · C# · Python · 
+C++ · C# · Python
 
 **Systems & DevOps**
 Linux · Bash · Git · GitHub · SSH
@@ -33,7 +33,10 @@ VS Code · WSL · AWS
 
 ## 🚀 Projects
 
-Log Archive Tool
+### Log Archive Tool
+A Bash-based Linux utility that finds old log files and creates compressed `tar.gz` archives.
+
+🔗 [View Project](https://github.com/mariam-nasr022/log_archive_tool)
 
 ---
 
