@@ -1,16 +1,43 @@
-## Hi there 👋
+# Mariam Nasr
 
-<!--
-**mariam-nasr022/mariam-nasr022** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer & Information Science Student at Mansoura University
 
-Here are some ideas to get you started:
+💻 Interested in Software Development, Linux, System Administration, and DevOps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Currently building my skills in Linux, Bash Scripting, Git & GitHub
+
+---
+
+## 🛠️ Technologies & Tools
+
+**Programming Languages**
+C++ · C# · Python · 
+
+**Systems & DevOps**
+Linux · Bash · Git · GitHub · SSH
+
+**Tools**
+VS Code · WSL · AWS
+
+---
+
+## 📚 Currently Learning
+
+- Linux & System Administration
+- Bash Scripting
+- Git & GitHub
+- Network Infrastructure
+- DevOps Fundamentals
+
+---
+
+## 🚀 Projects
+
+Log Archive Tool
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: [Mariam Nasr](https://www.linkedin.com/in/mariam-nasr-9078b3396)
+- GitHub: [mariam-nasr022](https://github.com/mariam-nasr022)
