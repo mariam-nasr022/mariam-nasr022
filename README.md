@@ -2,9 +2,9 @@
 
 🎓 Computer & Information Science Student at Mansoura University
 
-💻 Linux & System Administration | Bash Scripting | Git & GitHub | DevOps
+💻 Linux & System Administration | Bash Scripting | DevOps
 
-Currently building my skills in Linux, Bash Scripting, Git & GitHub.
+Currently building my skills in Linux, Bash Scripting and Networking. 
 
 ---
 
@@ -14,7 +14,7 @@ Currently building my skills in Linux, Bash Scripting, Git & GitHub.
 C++ · C# · Python
 
 **Systems & DevOps**
-Linux · Bash · Git · GitHub · SSH
+Linux · Bash · Git · SSH
 
 **Tools**
 VS Code · WSL · AWS
@@ -25,7 +25,7 @@ VS Code · WSL · AWS
 
 - Linux & System Administration
 - Bash Scripting
-- Git & GitHub
+- Git 
 - Network Infrastructure
 - DevOps Fundamentals
 
