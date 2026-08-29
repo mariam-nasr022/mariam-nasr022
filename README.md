@@ -38,6 +38,12 @@ A Bash-based Linux utility that finds old log files and creates compressed `tar.
 
 🔗 [View Project](https://github.com/mariam-nasr022/log_archive_tool)
 
+System Health & Performance Monitor
+
+A Bash-based Linux monitoring tool that checks CPU, memory, disk, services, networking, system logs, and basic security.
+
+🔗 [View Project](https://github.com/mariam-nasr022/Health_Check_toll)
+
 ---
 
 ## 📫 Connect With Me
